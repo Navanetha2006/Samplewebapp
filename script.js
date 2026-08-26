@@ -1,6 +1,15 @@
-const button = document.getElementById("btn");
-const message = document.getElementById("message");
+// =========================
+// LEARN MORE BUTTON
+// =========================
 
-button.addEventListener("click", () => {
-    message.textContent = "🎉 Button clicked successfully!";
+const learnMoreBtn = document.getElementById("learnMoreBtn");
+
+learnMoreBtn.addEventListener("click", function () {
+
+    const aboutSection = document.getElementById("about");
+
+    aboutSection.scrollIntoView({
+        behavior: "smooth"
+    });
+
 });
